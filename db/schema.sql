@@ -27,3 +27,6 @@ CREATE TABLE IF NOT EXISTS events (
 );
 CREATE INDEX IF NOT EXISTS idx_subscribers_status ON subscribers(status);
 CREATE INDEX IF NOT EXISTS idx_events_send ON events(send_id);
+INSERT OR IGNORE INTO subscribers(email,status,source,confirmed_at) VALUES
+('ritikakapoor1311@gmail.com','confirmed','seed',CURRENT_TIMESTAMP),
+('sahil.231090@gmail.com','confirmed','seed',CURRENT_TIMESTAMP);
